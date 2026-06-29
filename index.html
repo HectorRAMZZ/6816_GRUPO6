@@ -1,0 +1,394 @@
+<!--
+  URL de inspiración: https://deepmind.google/
+  Integrantes: HECTOR FELIPE RAMOS ZURITA, Anghelo Luis Aranda Ramirez, DANIELA ESTHER PAUCAR CHAVEZ
+  Tema: Sitio web de noticias sobre Machine Learning
+-->
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ML News — Noticias de Machine Learning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;450;500;700&display=swap"
+    rel="stylesheet" onerror="this.href='https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap'">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="header__inner container">
+      <a href="#" class="header__logo">ML News</a>
+      <nav class="header__nav">
+        <a href="#hero" class="header__link">Inicio</a>
+        <a href="#conceptos" class="header__link">Conceptos</a>
+        <a href="#noticias" class="header__link">Noticias</a>
+        <a href="#modelos" class="header__link">Modelos</a>
+        <a href="#codigo" class="header__link">Código</a>
+        <a href="#recursos" class="header__link">Recursos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="banner">
+      <img src="media/banner.png" alt="ML News Banner" class="banner__img">
+    </div>
+    <section id="hero" class="hero">
+      <div class="container">
+        <span class="hero__tag">Machine Learning</span>
+        <h1 class="hero__title">Pioneering intelligence to solve complex problems</h1>
+        <p class="hero__subtitle">
+          Exploramos los avances más recientes en aprendizaje automático,
+          deep learning y ciencia de datos que están transformando la forma en que entendemos el mundo y construimos el
+          futuro.
+        </p>
+        <div class="hero__actions">
+          <a href="#noticias" class="hero__cta">Explorar investigaciones</a>
+          <span class="hero__note">Última actualización: Junio 2026</span>
+        </div>
+
+        <div class="hero__meta">
+          <div class="hero__meta-item">
+            <span class="material-symbols-outlined">info</span>
+            <p><strong>Tema:</strong> Sitio web de noticias sobre Machine Learning</p>
+          </div>
+          <div class="hero__meta-item">
+            <span class="material-symbols-outlined">group</span>
+            <p><strong>Grupo 6:</strong> Hector Felipe Ramos Zurita, Anghelo Luis Aranda Ramirez, Daniela Esther Paucar
+              Chavez</p>
+          </div>
+          <div class="hero__meta-item">
+            <span class="material-symbols-outlined">link</span>
+            <p><strong>Inspiración:</strong> <a href="https://deepmind.google/" target="_blank">deepmind.google</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="overview">
+      <div class="container">
+        <h2 class="overview__title">Accelerating science and humanity</h2>
+        <p class="overview__text">
+          Nos dedicamos a comprender los mecanismos fundamentales de la inteligencia artificial. A través de la
+          investigación abierta y la colaboración, buscamos desarrollar sistemas que puedan resolver algunos de los
+          desafíos globales más apremiantes en ciencia, medicina y sostenibilidad.
+        </p>
+      </div>
+    </section>
+
+    <section id="conceptos" class="conceptos">
+      <div class="container">
+        <h2 class="section__title">Conceptos Clave</h2>
+        <div class="conceptos__grid">
+          <div class="concepto__card">
+            <span class="material-symbols-outlined">model_training</span>
+            <h3>Supervisado</h3>
+            <p>Modelos entrenados con datos etiquetados para predecir resultados.</p>
+          </div>
+          <div class="concepto__card">
+            <span class="material-symbols-outlined">bubble_chart</span>
+            <h3>No Supervisado</h3>
+            <p>Descubre patrones ocultos en datos sin etiquetas previas.</p>
+          </div>
+          <div class="concepto__card">
+            <span class="material-symbols-outlined">smart_toy</span>
+            <h3>Refuerzo</h3>
+            <p>Agentes que aprenden a tomar decisiones a través de recompensas.</p>
+          </div>
+          <div class="concepto__card">
+            <span class="material-symbols-outlined">psychology</span>
+            <h3>Deep Learning</h3>
+            <p>Redes neuronales profundas capaces de extraer características jerárquicas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="noticias" class="news">
+      <div class="container">
+        <header class="news__header">
+          <h2 class="section__title">Research & Discoveries</h2>
+          <p class="section__desc">Últimos avances y publicaciones revisadas por pares de nuestra comunidad de
+            investigación.</p>
+        </header>
+        <div class="news__grid">
+          <article class="card">
+            <div class="card__body">
+              <span class="card__tag">Investigación</span>
+              <h3 class="card__title">DeepMind presenta nuevo modelo de razonamiento matemático</h3>
+              <p class="card__text">El sistema alcanza rendimiento récord en tareas de razonamiento matemático complejo,
+                superando a modelos anteriores en un 23%. Este avance permite nuevas fronteras en la demostración
+                automática de teoremas.</p>
+              <div class="card__footer">
+                <span class="card__date">15 Jun 2026</span>
+                <a href="#" class="card__link btn-details" 
+                   data-title="DeepMind presenta nuevo modelo de razonamiento matemático"
+                   data-authors="DeepMind Math Team, 2026"
+                   data-abstract="Presentamos un nuevo modelo entrenado específicamente para resolver problemas matemáticos complejos. Combina búsqueda por árbol con modelos autorregresivos."
+                   data-metrics="Rendimiento récord (+23% sobre iteraciones previas)"
+                   data-arxiv="https://arxiv.org/"
+                   data-github="https://github.com/google-deepmind">
+                   Leer paper <span class="material-symbols-outlined">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__body">
+              <span class="card__tag">Robótica</span>
+              <h3 class="card__title">Avances en aprendizaje por refuerzo para robots autónomos</h3>
+              <p class="card__text">Investigadores logran que robots aprendan tareas complejas con mínima intervención
+                humana usando algoritmos avanzados de Reinforcement Learning, reduciendo el tiempo de entrenamiento
+                drásticamente.</p>
+              <div class="card__footer">
+                <span class="card__date">10 Jun 2026</span>
+                <a href="#" class="card__link btn-details"
+                   data-title="Avances en aprendizaje por refuerzo para robots autónomos"
+                   data-authors="Robotics Lab, 2026"
+                   data-abstract="Los investigadores logran que los robots aprendan tareas con mínima intervención usando algoritmos avanzados de RL en entornos simulados y reales."
+                   data-metrics="Reducción del 40% en tiempo de entrenamiento"
+                   data-arxiv="https://arxiv.org/"
+                   data-github="https://github.com/">
+                   Leer paper <span class="material-symbols-outlined">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__body">
+              <span class="card__tag">NLP</span>
+              <h3 class="card__title">Nuevo benchmark para modelos de lenguaje multimodales</h3>
+              <p class="card__text">Comunidad académica lanza un conjunto de datos extenso para evaluar LLMs en tareas
+                de comprensión profunda y generación, estableciendo un nuevo estándar para la evaluación de capacidades
+                cognitivas.</p>
+              <div class="card__footer">
+                <span class="card__date">5 Jun 2026</span>
+                <a href="#" class="card__link btn-details"
+                   data-title="Nuevo benchmark para modelos de lenguaje multimodales"
+                   data-authors="AI Evaluation Consortium, 2026"
+                   data-abstract="Un conjunto de datos extenso para evaluar LLMs en tareas de comprensión profunda y generación, estableciendo un nuevo estándar para capacidades cognitivas."
+                   data-metrics="Evaluación de más de 10k escenarios multimodales"
+                   data-arxiv="https://arxiv.org/"
+                   data-github="https://paperswithcode.com/">
+                   Leer paper <span class="material-symbols-outlined">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="modelos" class="modelos">
+      <div class="container">
+        <h2 class="section__title">Modelos Destacados</h2>
+        <div class="table-responsive">
+          <table class="modelos__table">
+            <thead>
+              <tr>
+                <th>Modelo</th>
+                <th>Creador</th>
+                <th>Parámetros</th>
+                <th>Caso de Uso Principal</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>GPT-5.6 Sol</td>
+                <td>OpenAI</td>
+                <td>No revelado (MoE)</td>
+                <td>Razonamiento avanzado, ciberseguridad defensiva y agentes autónomos complejos.</td>
+              </tr>
+              <tr>
+                <td>Claude Fable 5</td>
+                <td>Anthropic</td>
+                <td>No revelado (MoE)</td>
+                <td>Ingeniería de software autónoma de largo horizonte y lógica analítica extrema.</td>
+              </tr>
+              <tr>
+                <td>Gemini 3.5</td>
+                <td>Google</td>
+                <td>No revelado (Nativo)</td>
+                <td>Flujos de trabajo "agénticos", razonamiento multimodal y contexto de escala masiva.</td>
+              </tr>
+              <tr>
+                <td>Grok 4</td>
+                <td>xAI</td>
+                <td>No revelado</td>
+                <td>Análisis y síntesis de eventos globales en tiempo real integrado con la plataforma X.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="codigo" class="codigo">
+      <div class="container">
+        <h2 class="section__title">Inferencia rápida (Transformers)</h2>
+        <div class="codigo__wrapper">
+          <div class="codigo__header">
+            <div class="codigo__dots">
+              <span class="codigo__dot codigo__dot--red"></span>
+              <span class="codigo__dot codigo__dot--yellow"></span>
+              <span class="codigo__dot codigo__dot--green"></span>
+            </div>
+            <span class="codigo__lang">sentiment_analysis.py</span>
+          </div>
+          <pre><code><span class="keyword">from</span> transformers <span class="keyword">import</span> pipeline
+
+<span class="comment"># Cargar modelo de análisis de sentimiento pre-entrenado</span>
+classifier = pipeline(<span class="string">"sentiment-analysis"</span>)
+result = classifier(<span class="string">"Machine learning is accelerating scientific discovery!"</span>)
+
+<span class="built_in">print</span>(result) <span class="comment"># [{'label': 'POSITIVE', 'score': 0.9998}]</span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="video" class="video-section">
+      <div class="container">
+        <h2 class="section__title">Video destacado</h2>
+        <p class="section__desc">Una introducción a los fundamentos del Machine Learning y su impacto en la sociedad
+          actual.</p>
+        <div class="video-section__wrapper">
+          <video class="video-section__player" controls preload="metadata">
+            <source src="media/video.mp4" type="video/mp4">
+            Tu navegador no soporta el elemento de video.
+          </video>
+        </div>
+        <div class="audio-player" id="audioPlayer">
+          <button class="audio-player__toggle" id="audioToggle" aria-label="Reproducir audio">
+            <span class="material-symbols-outlined">play_arrow</span>
+          </button>
+          <div class="audio-player__info">
+            <span class="audio-player__title">Audio en español</span>
+            <div class="audio-player__bar">
+              <div class="audio-player__progress" id="audioProgress"></div>
+            </div>
+          </div>
+          <audio id="audioEl" src="media/audio.mp3" preload="metadata"></audio>
+        </div>
+      </div>
+    </section>
+
+    <section id="recursos" class="recursos">
+      <div class="container">
+        <h2 class="section__title">Recursos Académicos</h2>
+        <ul class="recursos__list">
+          <li><a href="https://arxiv.org/list/cs.AI/recent" target="_blank">arXiv (cs.AI)</a> - Últimos papers sin revisión.</li>
+          <li><a href="https://paperswithcode.com/" target="_blank">Papers with Code</a> - Investigaciones con código fuente y benchmarks.</li>
+          <li><a href="https://huggingface.co/" target="_blank">Hugging Face</a> - Plataforma líder de modelos open-source.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto" class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <span class="footer__logo">ML News</span>
+          <p class="footer__desc">Tu fuente de noticias sobre Machine Learning e inteligencia artificial.</p>
+        </div>
+        <div class="footer__info">
+          <p class="footer__course">Curso: Fundamentos de Machine Learning — ISIL</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2026 ML News. Inspirado en <a href="https://deepmind.google/" target="_blank"
+            rel="noopener">deepmind.google</a>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="paper-modal" class="modal">
+    <div class="modal__inner">
+      <button id="modal-close" class="modal__close"><span class="material-symbols-outlined">close</span></button>
+      <h3 id="modal-title" class="modal__title">Title</h3>
+      <p id="modal-authors" class="modal__authors">Authors</p>
+      <div class="modal__content">
+        <h4>Abstract</h4>
+        <p id="modal-abstract">Abstract text</p>
+        <h4>Métricas Clave</h4>
+        <p id="modal-metrics">Metrics</p>
+      </div>
+      <div class="modal__actions">
+        <a id="modal-arxiv" href="#" target="_blank" class="modal__btn">Ver en arXiv</a>
+        <a id="modal-github" href="#" target="_blank" class="modal__btn modal__btn--secondary">Ver Código</a>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+    const modal = document.getElementById('paper-modal');
+    const closeBtn = document.getElementById('modal-close');
+    const buttons = document.querySelectorAll('.btn-details');
+
+    buttons.forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        document.getElementById('modal-title').textContent = btn.dataset.title;
+        document.getElementById('modal-authors').textContent = btn.dataset.authors;
+        document.getElementById('modal-abstract').textContent = btn.dataset.abstract;
+        document.getElementById('modal-metrics').textContent = btn.dataset.metrics;
+        document.getElementById('modal-arxiv').href = btn.dataset.arxiv;
+        document.getElementById('modal-github').href = btn.dataset.github;
+        
+        modal.showModal();
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    closeBtn.addEventListener('click', () => {
+      modal.close();
+      document.body.style.overflow = '';
+    });
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        modal.close();
+        document.body.style.overflow = '';
+      }
+    });
+
+    // Audio player
+    const audioEl = document.getElementById('audioEl');
+    const audioToggle = document.getElementById('audioToggle');
+    const audioProgress = document.getElementById('audioProgress');
+    const player = document.getElementById('audioPlayer');
+
+    audioToggle.addEventListener('click', () => {
+      if (audioEl.paused) {
+        audioEl.play();
+        audioToggle.innerHTML = '<span class="material-symbols-outlined">pause</span>';
+        player.classList.add('audio-player--playing');
+      } else {
+        audioEl.pause();
+        audioToggle.innerHTML = '<span class="material-symbols-outlined">play_arrow</span>';
+        player.classList.remove('audio-player--playing');
+      }
+    });
+
+    audioEl.addEventListener('timeupdate', () => {
+      const pct = (audioEl.currentTime / audioEl.duration) * 100;
+      audioProgress.style.width = pct + '%';
+    });
+
+    audioEl.addEventListener('ended', () => {
+      audioToggle.innerHTML = '<span class="material-symbols-outlined">play_arrow</span>';
+      player.classList.remove('audio-player--playing');
+      audioProgress.style.width = '0%';
+    });
+  </script>
+
+</body>
+
+</html>
